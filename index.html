@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CAT System - Computer Assisted Test</title>
+  <title>CAT System - Simulasi SKD CPNS (TWK, TIU, TKP)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -30,12 +30,12 @@
           </div>
           <div>
             <h1 class="font-bold text-lg leading-tight tracking-wide">COMPUTER ASSISTED TEST</h1>
-            <p class="text-xs text-blue-200">Sistem Evaluasi & Seleksi Berbasis Komputer</p>
+            <p class="text-xs text-blue-200">Simulasi Seleksi Kompetensi Dasar (TWK &bull; TIU &bull; TKP)</p>
           </div>
         </div>
         <button onclick="openAdminAuth()" class="bg-amber-400 hover:bg-amber-300 text-blue-950 font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg shadow transition flex items-center gap-2">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-          Mode Admin (Soal & User)
+          Mode Admin (Soal &amp; User)
         </button>
       </div>
     </header>
@@ -50,11 +50,11 @@
         <div class="grid grid-cols-2 gap-3 text-sm">
           <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
             <p class="text-xs text-slate-500">Jumlah Soal</p>
-            <p id="info-total-soal" class="font-bold text-lg text-blue-900">10 Butir</p>
+            <p id="info-total-soal" class="font-bold text-lg text-blue-900">50 Butir</p>
           </div>
           <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
             <p class="text-xs text-slate-500">Durasi Waktu</p>
-            <p id="info-durasi" class="font-bold text-lg text-blue-900">15 Menit</p>
+            <p id="info-durasi" class="font-bold text-lg text-blue-900">45 Menit</p>
           </div>
           <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
             <p class="text-xs text-slate-500">Passing Grade</p>
@@ -67,7 +67,7 @@
         </div>
         <ul class="text-xs text-slate-600 space-y-2 list-disc pl-4 leading-relaxed">
           <li>Masukkan <strong>NIK Peserta</strong> dan <strong>Token Ujian</strong> yang telah terdaftar.</li>
-          <li>Timer berjalan otomatis saat tombol <strong>Mulai Ujian</strong> ditekan dan tidak dapat dijeda.</li>
+          <li>Timer berjalan otomatis saat tombol <strong>Verifikasi &amp; Mulai Ujian</strong> ditekan dan tidak dapat dijeda.</li>
           <li>Gunakan indikator warna pada navigasi soal: <span class="text-emerald-600 font-semibold">Hijau</span> (Dijawab), <span class="text-amber-600 font-semibold">Kuning</span> (Ragu-ragu).</li>
           <li>Ujian otomatis tersimpan dan terkumpul ketika waktu habis.</li>
         </ul>
@@ -81,7 +81,7 @@
       <!-- Form Login Peserta -->
       <div class="md:col-span-3 bg-white rounded-xl shadow-sm border border-slate-200 p-6 sm:p-8">
         <h2 class="text-xl font-bold text-slate-800 mb-1">Verifikasi Peserta Ujian</h2>
-        <p class="text-sm text-slate-500 mb-6">Silakan masukkan NIK peserta dan token untuk memulai sesi CAT.</p>
+        <p class="text-sm text-slate-500 mb-6">Silakan masukkan NIK peserta dan token untuk memulai sesi CAT SKD.</p>
 
         <form id="form-login-peserta" onsubmit="handleParticipantLogin(event)" class="space-y-4">
           <div>
@@ -99,7 +99,7 @@
           <div>
             <label class="block text-sm font-semibold text-slate-700 mb-1">Paket Kategori Soal</label>
             <select id="login-category-filter" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:ring-2 focus:ring-blue-600 outline-none text-sm bg-white">
-              <option value="ALL">Semua Kategori (Paket Lengkap)</option>
+              <option value="ALL">Semua Kategori (Paket Lengkap 50 Soal)</option>
             </select>
           </div>
 
@@ -114,7 +114,7 @@
     </main>
 
     <footer class="bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500">
-      Sistem Simulasi CAT (Computer Assisted Test) &copy; 2026
+      Sistem Simulasi CAT SKD (TWK, TIU, TKP) &copy; 2026
     </footer>
   </div>
 
@@ -136,7 +136,7 @@
             <p class="text-xs text-slate-300">Auto-submit saat 00:00</p>
           </div>
           <div id="timer-box" class="bg-blue-900 border border-blue-700 px-4 py-2 rounded-lg font-mono font-extrabold text-xl sm:text-2xl tracking-wider text-amber-300 shadow-inner">
-            15:00
+            45:00
           </div>
           <button onclick="confirmFinishExam()" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-lg shadow transition">
             Selesai Ujian
@@ -186,7 +186,7 @@
       <aside class="lg:col-span-4 bg-white rounded-xl shadow-sm border border-slate-200 p-5 space-y-4">
         <div class="flex items-center justify-between border-b border-slate-200 pb-3">
           <h3 class="font-bold text-slate-800 text-sm">Navigasi Nomor Soal</h3>
-          <span id="nav-progress-text" class="text-xs font-semibold text-blue-700">0 / 10 Dijawab</span>
+          <span id="nav-progress-text" class="text-xs font-semibold text-blue-700">0 / 50 Dijawab</span>
         </div>
 
         <div class="grid grid-cols-3 gap-2 text-center text-xs">
@@ -199,12 +199,12 @@
             <p class="text-amber-800">Ragu-ragu</p>
           </div>
           <div class="bg-slate-50 border border-slate-200 rounded-lg p-2">
-            <p id="count-empty" class="font-extrabold text-base text-slate-700">10</p>
+            <p id="count-empty" class="font-extrabold text-base text-slate-700">50</p>
             <p class="text-slate-600">Kosong</p>
           </div>
         </div>
 
-        <div id="question-grid" class="grid grid-cols-5 gap-2 max-h-72 overflow-y-auto custom-scroll pr-1"></div>
+        <div id="question-grid" class="grid grid-cols-5 gap-2 max-h-80 overflow-y-auto custom-scroll pr-1"></div>
 
         <div class="pt-2 border-t border-slate-200 text-[11px] text-slate-500 space-y-1">
           <div class="flex items-center gap-2"><span class="w-3 h-3 rounded bg-emerald-600 inline-block"></span> Sudah dijawab</div>
@@ -242,7 +242,7 @@
         <div class="md:col-span-2 grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
           <div class="bg-slate-50 p-3 rounded-lg border border-slate-200">
             <p class="text-xs text-slate-500">Total Soal</p>
-            <p id="res-total" class="font-bold text-xl text-slate-800">10</p>
+            <p id="res-total" class="font-bold text-xl text-slate-800">50</p>
           </div>
           <div class="bg-emerald-50 p-3 rounded-lg border border-emerald-200">
             <p class="text-xs text-emerald-700">Benar</p>
@@ -319,7 +319,7 @@
               <input type="file" accept=".json" onchange="importQuestionsJSON(event)" class="hidden" />
             </label>
             <button onclick="resetDefaultQuestions()" class="bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-xs font-semibold px-3 py-2 rounded-lg">
-              Reset Default
+              Reset Default (50 Soal)
             </button>
           </div>
         </div>
@@ -334,7 +334,7 @@
 
             <div>
               <label class="block text-xs font-bold text-slate-600 mb-1">Kategori Soal</label>
-              <input type="text" id="inp-kategori" required placeholder="Contoh: TIU, TWK, atau Pemrograman Web"
+              <input type="text" id="inp-kategori" required placeholder="Contoh: TWK - Pilar Negara, TIU - Deret, atau TKP"
                 class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm" />
             </div>
 
@@ -511,8 +511,9 @@
   </div>
 
   <script>
-    // ==================== DATA DEFAULT ====================
+    // ==================== DATA DEFAULT (50 SOAL KHUSUS TWK, TIU, TKP) ====================
     const defaultQuestions = [
+      // --- TWK (15 SOAL: ID 1 - 15) ---
       {
         id: 1,
         category: "TWK - Pilar Negara",
@@ -531,6 +532,124 @@
       },
       {
         id: 3,
+        category: "TWK - Pilar Negara",
+        question: "Semboyan Bhinneka Tunggal Ika yang terdapat pada lambang negara Garuda Pancasila diambil dari kitab Sutasoma karangan...",
+        options: ["Mpu Prapanca", "Mpu Tantular", "Mpu Gandring", "Mpu Sedah", "Mpu Panuluh"],
+        answer: 1,
+        explanation: "Semboyan Bhinneka Tunggal Ika berasal dari kutipan kakawin Sutasoma yang ditulis oleh Mpu Tantular pada masa Kerajaan Majapahit."
+      },
+      {
+        id: 4,
+        category: "TWK - Konstitusi",
+        question: "Setelah amandemen UUD 1945, kekuasaan membentuk undang-undang berada di tangan...",
+        options: ["Presiden", "Dewan Perwakilan Rakyat (DPR)", "Majelis Permusyawaratan Rakyat (MPR)", "Mahkamah Agung (MA)", "Dewan Perwakilan Daerah (DPD)"],
+        answer: 1,
+        explanation: "Berdasarkan Pasal 20 ayat (1) UUD 1945 hasil amandemen, Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang."
+      },
+      {
+        id: 5,
+        category: "TWK - Nasionalisme",
+        question: "Organisasi pergerakan nasional pertama di Indonesia yang didirikan pada tanggal 20 Mei 1908 oleh Dr. Sutomo adalah...",
+        options: ["Sarekat Islam", "Indische Partij", "Budi Utomo", "Perhimpunan Indonesia", "Taman Siswa"],
+        answer: 2,
+        explanation: "Budi Utomo didirikan pada 20 Mei 1908 oleh Dr. Sutomo dan para mahasiswa STOVIA, yang diperingati sebagai Hari Kebangkitan Nasional."
+      },
+      {
+        id: 6,
+        category: "TWK - Integritas",
+        question: "Sikap menolak segala bentuk gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugas merupakan wujud nilai...",
+        options: ["Akuntabilitas", "Nasionalisme", "Anti Korupsi", "Efisiensi", "Kompetitif"],
+        answer: 2,
+        explanation: "Menolak gratifikasi merupakan bagian utama dari nilai integritas dan prinsip anti korupsi dalam pelayanan publik."
+      },
+      {
+        id: 7,
+        category: "TWK - Integritas",
+        question: "Aparatur maupun penyelenggara layanan publik yang memperlakukan setiap pengguna layanan tanpa membedakan suku, agama, ras, atau status sosial menerapkan prinsip...",
+        options: ["Efisiensi anggaran", "Non-diskriminatif dan keadilan", "Sentralisasi wewenang", "Hierarki birokrasi", "Kerahasiaan negara"],
+        answer: 1,
+        explanation: "Pelayanan publik yang berintegritas wajib menjunjung asas persamaan hak dan non-diskriminatif bagi seluruh warga negara."
+      },
+      {
+        id: 8,
+        category: "TWK - Pilar Negara",
+        question: "Bentuk negara Indonesia menurut Pasal 1 ayat (1) UUD 1945 adalah negara kesatuan yang berbentuk...",
+        options: ["Federasi", "Serikat", "Monarki Konstitusional", "Republik", "Persemakmuran"],
+        answer: 3,
+        explanation: "Pasal 1 ayat (1) UUD 1945 menyatakan secara tegas bahwa Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik."
+      },
+      {
+        id: 9,
+        category: "TWK - Bela Negara",
+        question: "Peristiwa Sumpah Pemuda pada tanggal 28 Oktober 1928 merupakan hasil dari Kongres Pemuda II yang diketuai oleh...",
+        options: ["Muhammad Yamin", "Sugondo Djojopuspito", "Wage Rudolf Supratman", "Amir Sjarifuddin", "Soenario Sastrowardoyo"],
+        answer: 1,
+        explanation: "Kongres Pemuda II diketuai oleh Sugondo Djojopuspito dari PPPI dengan wakil ketua R.M. Djoko Marsaid dan sekretaris Muhammad Yamin."
+      },
+      {
+        id: 10,
+        category: "TWK - Bahasa Indonesia",
+        question: "Penulisan kata baku sesuai Ejaan Bahasa Indonesia yang Disempurnakan (EYD V) yang tepat di bawah ini adalah...",
+        options: ["Apotik dan praktek", "Apotek dan praktik", "Apotik dan praktik", "Apotek dan praktek", "Apotheek dan praktik"],
+        answer: 1,
+        explanation: "Menurut KBBI dan EYD V, bentuk baku yang benar adalah 'apotek' dan 'praktik'."
+      },
+      {
+        id: 11,
+        category: "TWK - Konstitusi",
+        question: "Hak Dewan Perwakilan Rakyat (DPR) untuk meminta keterangan kepada Pemerintah mengenai kebijakan penting dan strategis disebut hak...",
+        options: ["Angket", "Interpelasi", "Menyatakan pendapat", "Inisiatif", "Amandemen"],
+        answer: 1,
+        explanation: "Hak interpelasi adalah hak DPR untuk meminta keterangan kepada Pemerintah mengenai kebijakan yang penting dan strategis serta berdampak luas."
+      },
+      {
+        id: 12,
+        category: "TWK - Pilar Negara",
+        question: "Pancasila sebagai sumber dari segala sumber hukum negara di Indonesia ditegaskan dalam Undang-Undang Nomor...",
+        options: ["UU No. 12 Tahun 2011", "UU No. 39 Tahun 1999", "UU No. 20 Tahun 2003", "UU No. 5 Tahun 2014", "UU No. 23 Tahun 2014"],
+        answer: 0,
+        explanation: "Pasal 2 UU No. 12 Tahun 2011 tentang Pembentukan Peraturan Perundang-undangan menegaskan Pancasila merupakan sumber segala sumber hukum negara."
+      },
+      {
+        id: 13,
+        category: "TWK - Nasionalisme",
+        question: "Peristiwa penculikan Soekarno dan Hatta ke Rengasdengklok pada 16 Agustus 1945 oleh golongan pemuda bertujuan untuk...",
+        options: [
+          "Menyusun kabinet pertama Republik Indonesia",
+          "Menjauhkan keduanya dari pengaruh Jepang agar segera memproklamasikan kemerdekaan",
+          "Menghindari serangan sekutu di Jakarta",
+          "Merumuskan dasar negara Pancasila",
+          "Menandatangani perjanjian menyerah dengan Jepang"
+        ],
+        answer: 1,
+        explanation: "Golongan pemuda membawa Soekarno-Hatta ke Rengasdengklok agar terbebas dari pengaruh Jepang dan segera memproklamasikan kemerdekaan atas kekuatan bangsa sendiri."
+      },
+      {
+        id: 14,
+        category: "TWK - Bela Negara",
+        question: "Pasal dalam UUD 1945 yang menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara adalah...",
+        options: ["Pasal 27 ayat (1)", "Pasal 27 ayat (3)", "Pasal 28A", "Pasal 30 ayat (1)", "Pasal 31 ayat (1)"],
+        answer: 1,
+        explanation: "Pasal 27 ayat (3) UUD 1945 berbunyi: 'Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.'"
+      },
+      {
+        id: 15,
+        category: "TWK - Bahasa Indonesia",
+        question: "Kalimat efektif di bawah ini yang menggunakan tanda baca dan pilihan kata secara tepat adalah...",
+        options: [
+          "Para hadirin sekalian dimohon berdiri sejenak.",
+          "Bagi semua peserta ujian diharapkan hadir tepat waktu.",
+          "Semua peserta ujian diharapkan hadir tepat waktu.",
+          "Demi untuk menjaga ketertiban, peserta dilarang membawa ponsel.",
+          "Surat itu ditujukan kepada Yth. Bapak Kepala Bagian Umum."
+        ],
+        answer: 2,
+        explanation: "Pilihan C paling efektif karena tidak mengandung pleonasme ('para hadirin sekalian', 'demi untuk') maupun preposisi yang mengaburkan subjek ('bagi semua...')."
+      },
+
+      // --- TIU (17 SOAL: ID 16 - 32) ---
+      {
+        id: 16,
         category: "TIU - Deret Angka",
         question: "Tentukan angka selanjutnya dari deret berikut: 3, 6, 12, 24, 48, ...",
         options: ["72", "84", "96", "108", "120"],
@@ -538,7 +657,23 @@
         explanation: "Pola deret dikalikan 2 pada setiap suku berikutnya (48 × 2 = 96)."
       },
       {
-        id: 4,
+        id: 17,
+        category: "TIU - Deret Angka",
+        question: "Tentukan dua angka berikutnya dari pola deret: 2, 5, 11, 23, 47, ..., ...",
+        options: ["94 dan 188", "95 dan 191", "93 dan 187", "96 dan 192", "91 dan 183"],
+        answer: 1,
+        explanation: "Pola deret adalah dikali 2 lalu ditambah 1 (47 × 2 + 1 = 95, dan 95 × 2 + 1 = 191)."
+      },
+      {
+        id: 18,
+        category: "TIU - Deret Angka",
+        question: "Tentukan angka yang tepat untuk melengkapi deret berikut: 100, 95, 85, 70, 50, ...",
+        options: ["20", "25", "30", "35", "40"],
+        answer: 1,
+        explanation: "Pola pengurangan bertingkat: -5, -10, -15, -20, maka berikutnya -25 (50 - 25 = 25)."
+      },
+      {
+        id: 19,
         category: "TIU - Penalaran Logis",
         question: "Semua mahasiswa Manajemen Informatika mempelajari basis data. Sebagian mahasiswa aktif di organisasi kampus. Kesimpulan yang paling tepat adalah...",
         options: [
@@ -552,87 +687,7 @@
         explanation: "Karena seluruh mahasiswa Manajemen Informatika mempelajari basis data, maka sebagian dari mereka yang aktif berorganisasi pasti juga mempelajari basis data."
       },
       {
-        id: 5,
-        category: "TIU - Aritmatika",
-        question: "Sebuah proyek perangkat lunak dikerjakan oleh 6 programmer dan selesai dalam 12 hari. Jika proyek tersebut harus selesai dalam 8 hari, berapa jumlah programmer yang dibutuhkan?",
-        options: ["7 orang", "8 orang", "9 orang", "10 orang", "12 orang"],
-        answer: 2,
-        explanation: "Perbandingan berbalik nilai: (6 × 12) / 8 = 72 / 8 = 9 programmer."
-      },
-      {
-        id: 6,
-        category: "TIU - Analogi Verbal",
-        question: "BUG : PROGRAMMER = PENYAKIT : ...",
-        options: ["Apoteker", "Dokter", "Pasien", "Rumah Sakit", "Obat"],
-        answer: 1,
-        explanation: "Programmer bertugas menemukan dan memperbaiki bug pada program, sebagaimana dokter mendiagnosis dan menyembuhkan penyakit."
-      },
-      {
-        id: 7,
-        category: "TWK - Integritas",
-        question: "Sikap menolak segala bentuk gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban atau tugas merupakan wujud nilai...",
-        options: ["Akuntabilitas", "Nasionalisme", "Anti Korupsi", "Efisiensi", "Kompetitif"],
-        answer: 2,
-        explanation: "Menolak gratifikasi merupakan bagian utama dari nilai integritas dan prinsip anti korupsi dalam pelayanan publik."
-      },
-      {
-        id: 8,
-        category: "TWK - Pilar Negara",
-        question: "Semboyan Bhinneka Tunggal Ika yang terdapat pada lambang negara Garuda Pancasila diambil dari kitab Sutasoma karangan...",
-        options: ["Mpu Prapanca", "Mpu Tantular", "Mpu Gandring", "Mpu Sedah", "Mpu Panuluh"],
-        answer: 1,
-        explanation: "Semboyan Bhinneka Tunggal Ika berasal dari kutipan kakawin Sutasoma yang ditulis oleh Mpu Tantular pada masa Kerajaan Majapahit."
-      },
-      {
-        id: 9,
-        category: "TWK - Konstitusi",
-        question: "Setelah amandemen UUD 1945, kekuasaan membentuk undang-undang berada di tangan...",
-        options: ["Presiden", "Dewan Perwakilan Rakyat (DPR)", "Majelis Permusyawaratan Rakyat (MPR)", "Mahkamah Agung (MA)", "Dewan Perwakilan Daerah (DPD)"],
-        answer: 1,
-        explanation: "Berdasarkan Pasal 20 ayat (1) UUD 1945 hasil amandemen, Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang."
-      },
-      {
-        id: 10,
-        category: "TWK - Nasionalisme",
-        question: "Organisasi pergerakan nasional pertama di Indonesia yang didirikan pada tanggal 20 Mei 1908 oleh Dr. Sutomo adalah...",
-        options: ["Sarekat Islam", "Indische Partij", "Budi Utomo", "Perhimpunan Indonesia", "Taman Siswa"],
-        answer: 2,
-        explanation: "Budi Utomo didirikan pada 20 Mei 1908 oleh Dr. Sutomo dan para mahasiswa STOVIA, yang diperingati sebagai Hari Kebangkitan Nasional."
-      },
-      {
-        id: 11,
-        category: "TWK - Integritas",
-        question: "Aparatur maupun penyelenggara layanan publik yang memperlakukan setiap pengguna layanan tanpa membedakan suku, agama, ras, atau status sosial menerapkan prinsip...",
-        options: ["Efisiensi anggaran", "Non-diskriminatif dan keadilan", "Sentralisasi wewenang", "Hierarki birokrasi", "Kerahasiaan negara"],
-        answer: 1,
-        explanation: "Pelayanan publik yang berintegritas wajib menjunjung asas persamaan hak dan non-diskriminatif bagi seluruh warga negara."
-      },
-      {
-        id: 12,
-        category: "TWK - Pilar Negara",
-        question: "Bentuk negara Indonesia menurut Pasal 1 ayat (1) UUD 1945 adalah negara kesatuan yang berbentuk...",
-        options: ["Federasi", "Serikat", "Monarki Konstitusional", "Republik", "Persemakmuran"],
-        answer: 3,
-        explanation: "Pasal 1 ayat (1) UUD 1945 menyatakan secara tegas bahwa Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik."
-      },
-      {
-        id: 13,
-        category: "TIU - Deret Angka",
-        question: "Tentukan dua angka berikutnya dari pola deret: 2, 5, 11, 23, 47, ..., ...",
-        options: ["94 dan 188", "95 dan 191", "93 dan 187", "96 dan 192", "91 dan 183"],
-        answer: 1,
-        explanation: "Pola deret adalah dikali 2 lalu ditambah 1 (2×2+1=5, 5×2+1=11, 47×2+1=95, dan 95×2+1=191)."
-      },
-      {
-        id: 14,
-        category: "TIU - Aritmatika",
-        question: "Harga sebuah lisensi software setelah mendapat diskon 20% adalah Rp480.000. Berapakah harga awal software tersebut sebelum diskon?",
-        options: ["Rp560.000", "Rp576.000", "Rp600.000", "Rp620.000", "Rp640.000"],
-        answer: 2,
-        explanation: "Harga setelah diskon = 80% dari harga awal. Harga awal = Rp480.000 / 0,8 = Rp600.000."
-      },
-      {
-        id: 15,
+        id: 20,
         category: "TIU - Penalaran Logis",
         question: "Jika server utama mengalami gangguan, maka akses portal ujian terhenti. Hari ini akses portal ujian berjalan lancar. Kesimpulan yang sah adalah...",
         options: [
@@ -646,7 +701,61 @@
         explanation: "Menggunakan aturan Modus Tollens: Jika P maka Q. Ternyata tidak Q (akses lancar), maka kesimpulannya tidak P (server utama tidak mengalami gangguan)."
       },
       {
-        id: 16,
+        id: 21,
+        category: "TIU - Penalaran Logis",
+        question: "Semua ASN wajib menjunjung tinggi integritas. Sebagian ASN bertugas di daerah terpencil. Simpulan yang tepat adalah...",
+        options: [
+          "Semua ASN yang bertugas di daerah terpencil tidak menjunjung integritas",
+          "Sebagian ASN yang bertugas di daerah terpencil wajib menjunjung tinggi integritas",
+          "Hanya ASN di kota besar yang menjunjung integritas",
+          "Semua ASN bertugas di daerah terpencil",
+          "Integritas hanya berlaku bagi ASN daerah terpencil"
+        ],
+        answer: 1,
+        explanation: "Sifat umum 'wajib menjunjung tinggi integritas' berlaku untuk semua anggota himpunan ASN, termasuk sebagian yang bertugas di daerah terpencil."
+      },
+      {
+        id: 22,
+        category: "TIU - Aritmatika",
+        question: "Sebuah pekerjaan dapat diselesaikan oleh 6 orang dalam waktu 12 hari. Jika pekerjaan tersebut harus selesai dalam 8 hari, berapa jumlah pekerja yang dibutuhkan?",
+        options: ["7 orang", "8 orang", "9 orang", "10 orang", "12 orang"],
+        answer: 2,
+        explanation: "Perbandingan berbalik nilai: (6 × 12) / 8 = 72 / 8 = 9 pekerja."
+      },
+      {
+        id: 23,
+        category: "TIU - Aritmatika",
+        question: "Harga sebuah tas setelah mendapat diskon 20% adalah Rp480.000. Berapakah harga awal tas tersebut sebelum diskon?",
+        options: ["Rp560.000", "Rp576.000", "Rp600.000", "Rp620.000", "Rp640.000"],
+        answer: 2,
+        explanation: "Harga setelah diskon = 80% dari harga awal. Harga awal = Rp480.000 / 0,8 = Rp600.000."
+      },
+      {
+        id: 24,
+        category: "TIU - Aritmatika",
+        question: "Sebuah kendaraan melaju dari Kota A ke Kota B sejauh 180 km dengan kecepatan rata-rata 60 km/jam. Jika berangkat pukul 07.15 WIB, pukul berapa kendaraan tersebut tiba di Kota B?",
+        options: ["09.45 WIB", "10.00 WIB", "10.15 WIB", "10.30 WIB", "11.15 WIB"],
+        answer: 2,
+        explanation: "Waktu tempuh = 180 km / 60 km/jam = 3 jam. Tiba = 07.15 + 03.00 = 10.15 WIB."
+      },
+      {
+        id: 25,
+        category: "TIU - Analogi Verbal",
+        question: "BUG : PROGRAMMER = PENYAKIT : ...",
+        options: ["Apoteker", "Dokter", "Pasien", "Rumah Sakit", "Obat"],
+        answer: 1,
+        explanation: "Programmer bertugas menemukan dan memperbaiki bug pada program, sebagaimana dokter mendiagnosis dan menyembuhkan penyakit."
+      },
+      {
+        id: 26,
+        category: "TIU - Analogi Verbal",
+        question: "HAKIM : PENGADILAN = DOKTER : ...",
+        options: ["Apotek", "Rumah Sakit", "Pasien", "Resep", "Stetoskop"],
+        answer: 1,
+        explanation: "Hakim menjalankan tugas profesinya di pengadilan, sebagaimana dokter menjalankan tugas profesinya di rumah sakit."
+      },
+      {
+        id: 27,
         category: "TIU - Analogi Verbal",
         question: "ENKRIPSI : KEAMANAN = KOMPRESI : ...",
         options: ["Kecepatan internet", "Ukuran berkas", "Resolusi layar", "Kapasitas baterai", "Kata sandi"],
@@ -654,7 +763,7 @@
         explanation: "Enkripsi bertujuan menjaga keamanan data, sedangkan kompresi bertujuan memperkecil ukuran berkas (file size)."
       },
       {
-        id: 17,
+        id: 28,
         category: "TIU - Perbandingan",
         question: "Perbandingan jumlah peserta pria dan wanita pada seleksi CAT adalah 3 : 5. Jika selisih jumlah peserta wanita dan pria adalah 40 orang, berapa total seluruh peserta?",
         options: ["120 orang", "140 orang", "160 orang", "180 orang", "200 orang"],
@@ -662,7 +771,47 @@
         explanation: "Selisih rasio = 5 - 3 = 2 bagian = 40 orang (1 bagian = 20 orang). Total rasio = 3 + 5 = 8 bagian × 20 = 160 orang."
       },
       {
-        id: 18,
+        id: 29,
+        category: "TIU - Sinonim & Antonim",
+        question: "Antonim (lawan kata) yang paling tepat untuk kata 'SPORADIS' adalah...",
+        options: ["Jarang", "Kerap", "Tersebar", "Berhenti", "Lambat"],
+        answer: 1,
+        explanation: "Sporadis bermakna kadang-kadang atau tidak tentu; lawan katanya adalah kerap (sering terjadi)."
+      },
+      {
+        id: 30,
+        category: "TIU - Sinonim & Antonim",
+        question: "Sinonim (persamaan kata) yang paling tepat untuk kata 'INSINUASI' adalah...",
+        options: ["Pujian", "Sindiran", "Keputusan", "Perintah", "Penjelasan"],
+        answer: 1,
+        explanation: "Menurut KBBI, insinuasi berarti tuduhan tersembunyi atau tidak terang-terangan; sindiran."
+      },
+      {
+        id: 31,
+        category: "TIU - Penalaran Analitis",
+        question: "Dalam antrean loket, Andi berdiri di depan Budi. Citra berdiri tepat di belakang Budi, sedangkan Dedi berdiri paling depan. Urutan antrean dari paling depan ke belakang adalah...",
+        options: [
+          "Dedi - Budi - Andi - Citra",
+          "Dedi - Andi - Budi - Citra",
+          "Andi - Dedi - Budi - Citra",
+          "Dedi - Andi - Citra - Budi",
+          "Andi - Budi - Citra - Dedi"
+        ],
+        answer: 1,
+        explanation: "Dedi paling depan, diikuti Andi (di depan Budi), lalu Budi, dan Citra tepat di belakang Budi: Dedi - Andi - Budi - Citra."
+      },
+      {
+        id: 32,
+        category: "TIU - Penalaran Analitis",
+        question: "Nilai ujian Rina lebih tinggi daripada Sinta, tetapi lebih rendah daripada Tono. Nilai ujian Udin lebih tinggi daripada Tono. Siapakah yang memperoleh nilai tertinggi?",
+        options: ["Rina", "Sinta", "Tono", "Udin", "Rina dan Tono"],
+        answer: 3,
+        explanation: "Urutan dari tertinggi ke terendah: Udin > Tono > Rina > Sinta. Maka nilai tertinggi diraih oleh Udin."
+      },
+
+      // --- TKP (18 SOAL: ID 33 - 50) ---
+      {
+        id: 33,
         category: "TKP - Pelayanan Publik",
         question: "Saat Anda sedang bertugas di loket pelayanan, seorang warga lanjut usia datang dengan kebingungan karena tidak memahami alur pengisian formulir online. Sikap terbaik yang Anda lakukan adalah...",
         options: [
@@ -676,77 +825,7 @@
         explanation: "Aspek Pelayanan Publik menilai empati, kesigapan, dan solusi nyata bagi kelompok rentan/lansia tanpa mengabaikan keramahan."
       },
       {
-        id: 19,
-        category: "TKP - Jejaring Kerja",
-        question: "Anda ditugaskan dalam tim lintas divisi untuk menyelesaikan proyek penting dalam waktu singkat, namun terjadi perbedaan pendapat yang tajam antaranggota tim. Langkah yang Anda ambil adalah...",
-        options: [
-          "Memilih diam dan mengikuti keputusan suara terbanyak tanpa memberi masukan",
-          "Memaksakan pendapat saya karena merasa paling memahami teknis pekerjaan",
-          "Memfasilitasi diskusi terbuka untuk mencari titik temu dan menyatukan kelebihan masing-masing usulan demi target tim",
-          "Melaporkan rekan yang berbeda pendapat kepada atasan agar segera diganti",
-          "Mengerjakan bagian tugas saya sendiri tanpa berkoordinasi dengan anggota lain"
-        ],
-        answer: 2,
-        explanation: "Aspek Jejaring Kerja mengutamakan kolaborasi, kemampuan mediasi konflik, dan orientasi pada pencapaian tujuan bersama."
-      },
-      {
-        id: 20,
-        category: "TKP - Sosial Budaya",
-        question: "Anda ditempatkan bertugas di daerah baru yang memiliki adat istiadat dan bahasa daerah yang sangat berbeda dengan daerah asal Anda. Bagaimana cara Anda beradaptasi?",
-        options: [
-          "Hanya bergaul dengan rekan kerja yang berasal dari daerah yang sama agar lebih nyaman",
-          "Mempelajari budaya serta bahasa setempat secara bertahap dan menghormati norma yang berlaku di masyarakat",
-          "Tetap mempertahankan kebiasaan lama saya dan meminta warga sekitar memahaminya",
-          "Membatasi interaksi sosial dengan warga sekitar hanya sebatas urusan pekerjaan formal",
-          "Mengajukan pindah tugas kembali ke daerah asal setelah beberapa bulan bekerja"
-        ],
-        answer: 1,
-        explanation: "Aspek Sosial Budaya mengukur keterbukaan terhadap keberagaman, kemampuan beradaptasi, serta penghormatan terhadap kearifan lokal."
-      },
-      {
-        id: 21,
-        category: "TKP - Teknologi Informasi",
-        question: "Instansi tempat Anda bekerja baru saja meluncurkan sistem aplikasi administrasi berbasis digital untuk menggantikan pencatatan manual, namun banyak rekan senior kesulitan menggunakannya. Sikap Anda adalah...",
-        options: [
-          "Fokus menggunakan sistem baru untuk pekerjaan sendiri saja karena bukan tugas saya mengajari orang lain",
-          "Tetap menggunakan cara manual karena lebih cepat dan sudah terbiasa",
-          "Mempelajari sistem baru tersebut hingga mahir, lalu berinisiatif membuat panduan singkat dan membantu rekan kerja yang kesulitan",
-          "Mengeluhkan aplikasi baru tersebut karena dianggap merepotkan alur kerja lama",
-          "Menunggu pelatihan resmi dari kantor pusat sebelum mencoba menggunakan aplikasi"
-        ],
-        answer: 2,
-        explanation: "Aspek Teknologi Informasi dan Komunikasi menilai adaptivitas terhadap transformasi digital serta inisiatif berbagi pengetahuan dengan rekan kerja."
-      },
-      {
-        id: 22,
-        category: "TKP - Profesionalisme",
-        question: "Sepuluh menit menjelang jam pulang kantor, atasan Anda meminta revisi laporan mendadak yang harus diserahkan kepada pimpinan esok pagi pukul 07.30 WIB. Tindakan Anda adalah...",
-        options: [
-          "Menolaknya secara halus karena sudah memasuki jam pulang kerja",
-          "Menerima tugas tersebut dengan penuh tanggung jawab dan menyelesaikannya dengan teliti sebelum diserahkan tepat waktu",
-          "Mengerjakannya secara terburu-buru sekadarnya agar bisa segera pulang",
-          "Melimpahkan tugas revisi tersebut kepada rekan kerja lain yang masih berada di ruangan",
-          "Menjanjikan akan mengerjakannya besok pagi setelah jam masuk kantor dimulai"
-        ],
-        answer: 1,
-        explanation: "Aspek Profesionalisme menekankan komitmen, tanggung jawab, dan kesiapan menyelesaikan tugas prioritas dengan kualitas terbaik."
-      },
-      {
-        id: 23,
-        category: "TKP - Anti Radikalisme",
-        question: "Di grup percakapan rekan kerja, seseorang membagikan informasi provokatif yang belum jelas kebenarannya dan berpotensi memecah belah kerukunan antarumat beragama. Sikap Anda adalah...",
-        options: [
-          "Langsung meneruskan pesan tersebut ke grup lain agar banyak orang tahu",
-          "Ikut berkomentar emosional menyudutkan kelompok tertentu",
-          "Memverifikasi kebenaran informasi tersebut, mengingatkan secara santun agar tidak menyebarkan hoaks provokatif, dan menjaga suasana tetap kondusif",
-          "Keluar dari grup tanpa memberikan penjelasan apa pun",
-          "Membiarkannya saja karena menganggap hal itu bukan urusan saya"
-        ],
-        answer: 2,
-        explanation: "Aspek Anti Radikalisme menilai ketegasan menolak hoaks pemecah belah, literasi digital, dan upaya aktif menjaga persatuan."
-      },
-      {
-        id: 24,
+        id: 34,
         category: "TKP - Pelayanan Publik",
         question: "Seorang pemohon layanan menyampaikan keluhan dengan nada tinggi karena berkas permohonannya tertunda akibat gangguan sistem server. Respons paling tepat yang Anda tunjukkan adalah...",
         options: [
@@ -760,21 +839,35 @@
         explanation: "Pelayanan publik menuntut pengendalian emosi, empati, transparansi informasi, serta kepastian solusi saat menghadapi keluhan."
       },
       {
-        id: 25,
-        category: "TKP - Profesionalisme",
-        question: "Saat memeriksa ulang data laporan keuangan kegiatan sebelum dikirim ke pimpinan, Anda menemukan kesalahan input angka yang dilakukan oleh diri Anda sendiri. Sikap Anda adalah...",
+        id: 35,
+        category: "TKP - Pelayanan Publik",
+        question: "Seorang kerabat dekat datang ke kantor tempat Anda bertugas dan meminta berkas perizinannya diproses lebih dulu melewati antrean pemohon lain. Tindakan Anda adalah...",
         options: [
-          "Membiarkannya dengan harapan pimpinan tidak memeriksa bagian rincian tersebut",
-          "Segera mengakui kekeliruan tersebut, memperbaikinya secara akurat sebelum dikirim, dan melakukan pengecekan ulang menyeluruh",
-          "Menyalahkan aplikasi pengolah angka yang dianggap sering error",
-          "Menunda pengiriman laporan tanpa memberi kabar kepada atasan",
-          "Mengubah data pembanding lainnya agar selisih angka tidak terlihat"
+          "Membantunya diam-diam agar tidak diketahui pemohon lain",
+          "Menolak secara halus dan menjelaskan dengan ramah bahwa semua pemohon dilayani sesuai nomor antrean dan prosedur yang berlaku",
+          "Meminta rekan kerja lain yang memproses berkas kerabat tersebut",
+          "Memprosesnya lebih dulu karena merasa tidak enak dengan keluarga",
+          "Menyuruhnya datang kembali setelah jam pelayanan tutup"
         ],
         answer: 1,
-        explanation: "Profesionalisme dan integritas menuntut kejujuran mengakui kesalahan, akuntabilitas, serta ketelitian melakukan koreksi segera."
+        explanation: "Pelayanan publik yang berintegritas menjunjung keadilan, transparansi, dan kesetaraan tanpa nepotisme."
       },
       {
-        id: 26,
+        id: 36,
+        category: "TKP - Jejaring Kerja",
+        question: "Anda ditugaskan dalam tim lintas divisi untuk menyelesaikan proyek penting dalam waktu singkat, namun terjadi perbedaan pendapat yang tajam antaranggota tim. Langkah yang Anda ambil adalah...",
+        options: [
+          "Memilih diam dan mengikuti keputusan suara terbanyak tanpa memberi masukan",
+          "Memaksakan pendapat saya karena merasa paling memahami teknis pekerjaan",
+          "Memfasilitasi diskusi terbuka untuk mencari titik temu dan menyatukan kelebihan masing-masing usulan demi target tim",
+          "Melaporkan rekan yang berbeda pendapat kepada atasan agar segera diganti",
+          "Mengerjakan bagian tugas saya sendiri tanpa berkoordinasi dengan anggota lain"
+        ],
+        answer: 2,
+        explanation: "Aspek Jejaring Kerja mengutamakan kolaborasi, kemampuan mediasi konflik, dan orientasi pada pencapaian tujuan bersama."
+      },
+      {
+        id: 37,
         category: "TKP - Jejaring Kerja",
         question: "Anda mendapatkan tugas baru yang belum pernah Anda tangani sebelumnya, sementara rekan satu ruangan Anda sangat berpengalaman di bidang tersebut. Langkah Anda adalah...",
         options: [
@@ -788,7 +881,77 @@
         explanation: "Kombinasi kemandirian belajar dan komunikasi kolaboratif dengan rekan kerja mencerminkan jejaring kerja yang sehat dan produktif."
       },
       {
-        id: 27,
+        id: 38,
+        category: "TKP - Jejaring Kerja",
+        question: "Rekan kerja satu tim Anda mengalami musibah keluarga sehingga tidak dapat menyelesaikan bagian laporannya tepat waktu menjelang tenggat presentasi. Sikap Anda adalah...",
+        options: [
+          "Membiarkan bagian tersebut kosong saat presentasi agar atasan tahu itu kesalahannya",
+          "Mengeluh di depan tim karena beban kerja menjadi bertambah",
+          "Berkoordinasi dengan anggota tim lain untuk membagi dan membantu menyelesaikan bagian tugasnya agar target tim tetap tercapai",
+          "Meminta penundaan jadwal presentasi kepada pimpinan tanpa mencoba menyelesaikannya",
+          "Menegur rekan tersebut agar tetap menyelesaikan pekerjaannya dari rumah"
+        ],
+        answer: 2,
+        explanation: "Solidaritas, empati tim, dan inisiatif mengambil alih tanggung jawab kolektif merupakan ciri jejaring kerja yang kuat."
+      },
+      {
+        id: 39,
+        category: "TKP - Sosial Budaya",
+        question: "Anda ditempatkan bertugas di daerah baru yang memiliki adat istiadat dan bahasa daerah yang sangat berbeda dengan daerah asal Anda. Bagaimana cara Anda beradaptasi?",
+        options: [
+          "Hanya bergaul dengan rekan kerja yang berasal dari daerah yang sama agar lebih nyaman",
+          "Mempelajari budaya serta bahasa setempat secara bertahap dan menghormati norma yang berlaku di masyarakat",
+          "Tetap mempertahankan kebiasaan lama saya dan meminta warga sekitar memahaminya",
+          "Membatasi interaksi sosial dengan warga sekitar hanya sebatas urusan pekerjaan formal",
+          "Mengajukan pindah tugas kembali ke daerah asal setelah beberapa bulan bekerja"
+        ],
+        answer: 1,
+        explanation: "Aspek Sosial Budaya mengukur keterbukaan terhadap keberagaman, kemampuan beradaptasi, serta penghormatan terhadap kearifan lokal."
+      },
+      {
+        id: 40,
+        category: "TKP - Sosial Budaya",
+        question: "Dalam rapat koordinasi masyarakat desa binaan, terjadi kesalahpahaman akibat perbedaan latar belakang budaya antarperwakilan warga. Sebagai fasilitator instansi, Anda akan...",
+        options: [
+          "Membubarkan rapat karena suasana dinilai tidak kondusif",
+          "Memihak kelompok warga yang jumlahnya lebih mayoritas",
+          "Menjadi penengah yang netral, mengajak semua pihak saling menghargai perbedaan pandangan, dan mengarahkan diskusi pada solusi bersama",
+          "Membiarkan mereka berdebat hingga selesai sendiri",
+          "Menyampaikan bahwa urusan adat tidak boleh dibawa ke dalam rapat"
+        ],
+        answer: 2,
+        explanation: "Kemampuan menjadi perekat pemersatu bangsa dalam keberagaman sosial budaya merupakan indikator utama TKP Sosial Budaya."
+      },
+      {
+        id: 41,
+        category: "TKP - Sosial Budaya",
+        question: "Rekan kerja Anda merayakan hari besar keagamaan yang berbeda dengan keyakinan Anda dan mengundang rekan sekantor untuk hadir dalam acara silaturahmi. Sikap Anda adalah...",
+        options: [
+          "Menolak undangan dengan alasan perbedaan keyakinan",
+          "Mengucapkan selamat dengan tulus dan hadir dalam acara silaturahmi sebagai bentuk penghormatan dan kerukunan antarumat beragama",
+          "Tidak memberikan respons apa pun terhadap undangan tersebut",
+          "Menyarankan agar acara tersebut tidak melibatkan rekan yang berbeda agama",
+          "Hanya hadir jika diwajibkan oleh atasan"
+        ],
+        answer: 1,
+        explanation: "Toleransi aktif dan penghormatan antarumat beragama menjaga keharmonisan lingkungan kerja yang majemuk."
+      },
+      {
+        id: 42,
+        category: "TKP - Teknologi Informasi",
+        question: "Instansi tempat Anda bekerja baru saja meluncurkan sistem aplikasi administrasi berbasis digital untuk menggantikan pencatatan manual, namun banyak rekan senior kesulitan menggunakannya. Sikap Anda adalah...",
+        options: [
+          "Fokus menggunakan sistem baru untuk pekerjaan sendiri saja karena bukan tugas saya mengajari orang lain",
+          "Tetap menggunakan cara manual karena lebih cepat dan sudah terbiasa",
+          "Mempelajari sistem baru tersebut hingga mahir, lalu berinisiatif membuat panduan singkat dan membantu rekan kerja yang kesulitan",
+          "Mengeluhkan aplikasi baru tersebut karena dianggap merepotkan alur kerja lama",
+          "Menunggu pelatihan resmi dari kantor pusat sebelum mencoba menggunakan aplikasi"
+        ],
+        answer: 2,
+        explanation: "Aspek Teknologi Informasi dan Komunikasi menilai adaptivitas terhadap transformasi digital serta inisiatif berbagi pengetahuan dengan rekan kerja."
+      },
+      {
+        id: 43,
         category: "TKP - Teknologi Informasi",
         question: "Anda menerima email mencurigakan yang mengatasnamakan instansi pusat dan meminta Anda memasukkan username serta password akun sistem internal melalui sebuah tautan. Tindakan yang paling tepat adalah...",
         options: [
@@ -800,6 +963,104 @@
         ],
         answer: 2,
         explanation: "Kesadaran keamanan siber (cybersecurity awareness) dan kepatuhan prosedur pelaporan insiden phishing merupakan bagian penting kompetensi TIK."
+      },
+      {
+        id: 44,
+        category: "TKP - Teknologi Informasi",
+        question: "Anda melihat alur pengarsipan dokumen di unit kerja Anda masih memakan waktu lama karena pencarian berkas fisik secara manual. Gagasan yang Anda tawarkan adalah...",
+        options: [
+          "Membiarkannya karena sistem tersebut sudah berjalan bertahun-tahun",
+          "Mengusulkan digitalisasi arsip dengan penamaan folder terstruktur dan indeks pencarian agar akses dokumen lebih cepat dan aman",
+          "Menambah jumlah lemari arsip fisik di ruangan",
+          "Meminta tambahan tenaga administrasi khusus untuk mencari berkas",
+          "Menyimpan seluruh dokumen penting di komputer pribadi tanpa cadangan"
+        ],
+        answer: 1,
+        explanation: "Pemanfaatan teknologi informasi untuk meningkatkan efisiensi dan efektivitas kerja merupakan inti kompetensi TIK."
+      },
+      {
+        id: 45,
+        category: "TKP - Profesionalisme",
+        question: "Sepuluh menit menjelang jam pulang kantor, atasan Anda meminta revisi laporan mendadak yang harus diserahkan kepada pimpinan esok pagi pukul 07.30 WIB. Tindakan Anda adalah...",
+        options: [
+          "Menolaknya secara halus karena sudah memasuki jam pulang kerja",
+          "Menerima tugas tersebut dengan penuh tanggung jawab dan menyelesaikannya dengan teliti sebelum diserahkan tepat waktu",
+          "Mengerjakannya secara terburu-buru sekadarnya agar bisa segera pulang",
+          "Melimpahkan tugas revisi tersebut kepada rekan kerja lain yang masih berada di ruangan",
+          "Menjanjikan akan mengerjakannya besok pagi setelah jam masuk kantor dimulai"
+        ],
+        answer: 1,
+        explanation: "Aspek Profesionalisme menekankan komitmen, tanggung jawab, dan kesiapan menyelesaikan tugas prioritas dengan kualitas terbaik."
+      },
+      {
+        id: 46,
+        category: "TKP - Profesionalisme",
+        question: "Saat memeriksa ulang data laporan keuangan kegiatan sebelum dikirim ke pimpinan, Anda menemukan kesalahan input angka yang dilakukan oleh diri Anda sendiri. Sikap Anda adalah...",
+        options: [
+          "Membiarkannya dengan harapan pimpinan tidak memeriksa bagian rincian tersebut",
+          "Segera mengakui kekeliruan tersebut, memperbaikinya secara akurat sebelum dikirim, dan melakukan pengecekan ulang menyeluruh",
+          "Menyalahkan aplikasi pengolah angka yang dianggap sering error",
+          "Menunda pengiriman laporan tanpa memberi kabar kepada atasan",
+          "Mengubah data pembanding lainnya agar selisih angka tidak terlihat"
+        ],
+        answer: 1,
+        explanation: "Profesionalisme dan integritas menuntut kejujuran mengakui kesalahan, akuntabilitas, serta ketelitian melakukan koreksi segera."
+      },
+      {
+        id: 47,
+        category: "TKP - Profesionalisme",
+        question: "Di tengah padatnya target pekerjaan bulanan, Anda diminta mengikuti bimbingan teknis peningkatan kompetensi selama dua hari. Sikap Anda adalah...",
+        options: [
+          "Menolak mengikuti bimbingan teknis karena pekerjaan di meja masih menumpuk",
+          "Mengikuti bimbingan teknis sambil mengerjakan tugas kantor sehingga keduanya tidak fokus",
+          "Mengatur skala prioritas pekerjaan sebelum kegiatan dimulai, mengikuti bimbingan teknis secara sungguh-sungguh, dan menerapkan ilmunya untuk mempercepat pekerjaan",
+          "Hanya mengisi daftar hadir di awal lalu kembali ke ruangan kerja",
+          "Meminta rekan lain menggantikan kehadiran saya di bimbingan teknis"
+        ],
+        answer: 2,
+        explanation: "Profesionalisme mencakup manajemen waktu yang baik dan kemauan terus mengembangkan kompetensi diri."
+      },
+      {
+        id: 48,
+        category: "TKP - Anti Radikalisme",
+        question: "Di grup percakapan rekan kerja, seseorang membagikan informasi provokatif yang belum jelas kebenarannya dan berpotensi memecah belah kerukunan antarumat beragama. Sikap Anda adalah...",
+        options: [
+          "Langsung meneruskan pesan tersebut ke grup lain agar banyak orang tahu",
+          "Ikut berkomentar emosional menyudutkan kelompok tertentu",
+          "Memverifikasi kebenaran informasi tersebut, mengingatkan secara santun agar tidak menyebarkan hoaks provokatif, dan menjaga suasana tetap kondusif",
+          "Keluar dari grup tanpa memberikan penjelasan apa pun",
+          "Membiarkannya saja karena menganggap hal itu bukan urusan saya"
+        ],
+        answer: 2,
+        explanation: "Aspek Anti Radikalisme menilai ketegasan menolak hoaks pemecah belah, literasi digital, dan upaya aktif menjaga persatuan."
+      },
+      {
+        id: 49,
+        category: "TKP - Anti Radikalisme",
+        question: "Anda mengetahui seorang rekan kerja mulai sering menyebarkan paham yang menolak ideologi Pancasila dan mengajak rekan lain untuk tidak mematuhi aturan negara. Langkah yang paling tepat adalah...",
+        options: [
+          "Ikut mendengarkan ajakannya karena merasa penasaran",
+          "Mengucilkannya secara kasar di depan umum",
+          "Mengajak berdiskusi secara persuasif tentang komitmen kebangsaan serta melaporkan indikasi penyebaran paham radikal tersebut kepada pimpinan/unit pembinaan sesuai prosedur",
+          "Mengunggah identitas rekan tersebut ke media sosial agar viral",
+          "Pura-pura tidak tahu agar hubungan pertemanan tetap aman"
+        ],
+        answer: 2,
+        explanation: "Deteksi dini, pendekatan persuasif, dan pelaporan berjenjang sesuai prosedur merupakan langkah tepat mencegah radikalisme di lingkungan kerja."
+      },
+      {
+        id: 50,
+        category: "TKP - Anti Radikalisme",
+        question: "Dalam suatu diskusi kebijakan publik, terdapat peserta yang memaksakan kehendak dengan mengancam akan melakukan tindakan anarkis apabila usulannya tidak diterima. Sikap Anda adalah...",
+        options: [
+          "Menyetujui usulannya karena takut terhadap ancaman yang disampaikan",
+          "Membalas ancamannya dengan nada yang lebih keras",
+          "Menolak segala bentuk kekerasan dan pemaksaan kehendak secara tegas, serta mengarahkan penyelesaian melalui mekanisme musyawarah yang konstitusional",
+          "Meninggalkan forum diskusi tanpa mengambil keputusan",
+          "Membiarkan peserta lain yang menghadapi ancaman tersebut"
+        ],
+        answer: 2,
+        explanation: "Anti radikalisme menolak keras cara-cara kekerasan dan pemaksaan kehendak, serta menegakkan penyelesaian masalah secara damai dan konstitusional."
       }
     ];
 
@@ -819,10 +1080,10 @@
     ];
 
     // ==================== STATE APLIKASI ====================
-    let questions = JSON.parse(localStorage.getItem("cat_questions_v3")) || [...defaultQuestions];
-    let users = JSON.parse(localStorage.getItem("cat_users_v3")) || [...defaultUsers];
-    let examResults = JSON.parse(localStorage.getItem("cat_results_v3")) || [];
-    let examConfig = JSON.parse(localStorage.getItem("cat_config_v3")) || { duration: 15, passingGrade: 70 };
+    let questions = JSON.parse(localStorage.getItem("cat_questions_v5")) || [...defaultQuestions];
+    let users = JSON.parse(localStorage.getItem("cat_users_v5")) || [...defaultUsers];
+    let examResults = JSON.parse(localStorage.getItem("cat_results_v5")) || [];
+    let examConfig = JSON.parse(localStorage.getItem("cat_config_v5")) || { duration: 45, passingGrade: 70 };
 
     let activeQuestions = [];
     let currentUser = null;
@@ -846,7 +1107,10 @@
 
       const catSelect = document.getElementById("login-category-filter");
       const categories = [...new Set(questions.map(q => q.category))];
-      catSelect.innerHTML = `<option value="ALL">Semua Kategori (${questions.length} Soal)</option>`;
+      catSelect.innerHTML = `<option value="ALL">Semua Kategori (${questions.length} Soal Lengkap)</option>`;
+      catSelect.innerHTML += `<option value="GROUP_TWK">Paket Khusus TWK (${questions.filter(q => q.category.startsWith("TWK")).length} Soal)</option>`;
+      catSelect.innerHTML += `<option value="GROUP_TIU">Paket Khusus TIU (${questions.filter(q => q.category.startsWith("TIU")).length} Soal)</option>`;
+      catSelect.innerHTML += `<option value="GROUP_TKP">Paket Khusus TKP (${questions.filter(q => q.category.startsWith("TKP")).length} Soal)</option>`;
       categories.forEach(cat => {
         const count = questions.filter(q => q.category === cat).length;
         catSelect.innerHTML += `<option value="${cat}">${cat} (${count} Soal)</option>`;
@@ -874,12 +1138,20 @@
         return;
       }
 
-      activeQuestions = selectedCat === "ALL"
-        ? [...questions]
-        : questions.filter(q => q.category === selectedCat);
+      if (selectedCat === "ALL") {
+        activeQuestions = [...questions];
+      } else if (selectedCat === "GROUP_TWK") {
+        activeQuestions = questions.filter(q => q.category.startsWith("TWK"));
+      } else if (selectedCat === "GROUP_TIU") {
+        activeQuestions = questions.filter(q => q.category.startsWith("TIU"));
+      } else if (selectedCat === "GROUP_TKP") {
+        activeQuestions = questions.filter(q => q.category.startsWith("TKP"));
+      } else {
+        activeQuestions = questions.filter(q => q.category === selectedCat);
+      }
 
       if (activeQuestions.length === 0) {
-        errBox.textContent = "Bank soal kosong! Silakan tambah soal melalui Mode Admin terlebih dahulu.";
+        errBox.textContent = "Bank soal pada kategori tersebut kosong! Silakan pilih kategori lain atau tambah soal di Mode Admin.";
         errBox.classList.remove("hidden");
         return;
       }
@@ -1092,7 +1364,7 @@
       const uIndex = users.findIndex(u => u.id === currentUser.id);
       if (uIndex !== -1) {
         users[uIndex].status = "Sudah Ujian";
-        localStorage.setItem("cat_users_v3", JSON.stringify(users));
+        localStorage.setItem("cat_users_v5", JSON.stringify(users));
       }
 
       examResults.unshift({
@@ -1104,7 +1376,7 @@
         score,
         status: passed ? "LULUS" : "TIDAK LULUS"
       });
-      localStorage.setItem("cat_results_v3", JSON.stringify(examResults));
+      localStorage.setItem("cat_results_v5", JSON.stringify(examResults));
 
       document.getElementById("res-user-info").textContent = `Peserta: ${currentUser.name} (NIK: ${currentUser.id})`;
       document.getElementById("res-score").textContent = score;
@@ -1213,7 +1485,7 @@
       const pg = parseInt(document.getElementById("cfg-pg").value, 10);
       if (dur > 0 && pg > 0 && pg <= 100) {
         examConfig = { duration: dur, passingGrade: pg };
-        localStorage.setItem("cat_config_v3", JSON.stringify(examConfig));
+        localStorage.setItem("cat_config_v5", JSON.stringify(examConfig));
         alert("Pengaturan durasi & passing grade berhasil disimpan!");
       }
     }
@@ -1245,7 +1517,7 @@
         e.target.reset();
       }
 
-      localStorage.setItem("cat_questions_v3", JSON.stringify(questions));
+      localStorage.setItem("cat_questions_v5", JSON.stringify(questions));
       renderAdminSoalList();
     }
 
@@ -1274,7 +1546,7 @@
     function deleteQuestion(id) {
       if (!confirm("Hapus soal ini dari bank soal?")) return;
       questions = questions.filter(q => q.id !== id);
-      localStorage.setItem("cat_questions_v3", JSON.stringify(questions));
+      localStorage.setItem("cat_questions_v5", JSON.stringify(questions));
       renderAdminSoalList();
     }
 
@@ -1282,7 +1554,7 @@
       const filterSelect = document.getElementById("admin-filter-cat");
       const currentFilter = filterSelect.value;
       const cats = [...new Set(questions.map(q => q.category))];
-      filterSelect.innerHTML = `<option value="ALL">Semua Kategori</option>`;
+      filterSelect.innerHTML = `<option value="ALL">Semua Kategori (${questions.length})</option>`;
       cats.forEach(c => {
         filterSelect.innerHTML += `<option value="${c}" ${c === currentFilter ? "selected" : ""}>${c}</option>`;
       });
@@ -1319,7 +1591,7 @@
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = "bank_soal_cat.json";
+      a.download = "bank_soal_skd_50.json";
       a.click();
     }
 
@@ -1332,7 +1604,7 @@
           const parsed = JSON.parse(ev.target.result);
           if (Array.isArray(parsed)) {
             questions = parsed;
-            localStorage.setItem("cat_questions_v3", JSON.stringify(questions));
+            localStorage.setItem("cat_questions_v5", JSON.stringify(questions));
             renderAdminSoalList();
             alert("Berhasil mengimpor bank soal!");
           }
@@ -1344,9 +1616,9 @@
     }
 
     function resetDefaultQuestions() {
-      if (!confirm("Kembalikan soal ke 10 soal bawaan?")) return;
+      if (!confirm("Kembalikan bank soal ke 50 soal bawaan (TWK, TIU, TKP)?")) return;
       questions = [...defaultQuestions];
-      localStorage.setItem("cat_questions_v3", JSON.stringify(questions));
+      localStorage.setItem("cat_questions_v5", JSON.stringify(questions));
       renderAdminSoalList();
     }
 
@@ -1363,7 +1635,7 @@
       }
 
       users.push({ id, name, token, status: "Belum Ujian" });
-      localStorage.setItem("cat_users_v3", JSON.stringify(users));
+      localStorage.setItem("cat_users_v5", JSON.stringify(users));
       renderAdminUserTable();
       e.target.reset();
       document.getElementById("new-user-token").value = "CAT2026";
@@ -1373,7 +1645,7 @@
       const idx = users.findIndex(u => u.id === id);
       if (idx !== -1) {
         users[idx].status = "Belum Ujian";
-        localStorage.setItem("cat_users_v3", JSON.stringify(users));
+        localStorage.setItem("cat_users_v5", JSON.stringify(users));
         renderAdminUserTable();
       }
     }
@@ -1381,14 +1653,14 @@
     function deleteUserAccount(id) {
       if (!confirm("Hapus akun peserta ini?")) return;
       users = users.filter(u => u.id !== id);
-      localStorage.setItem("cat_users_v3", JSON.stringify(users));
+      localStorage.setItem("cat_users_v5", JSON.stringify(users));
       renderAdminUserTable();
     }
 
     function resetDefaultUsers() {
       if (!confirm("Kembalikan daftar peserta ke data awal (Tumpal & Deswita)?")) return;
       users = [...defaultUsers];
-      localStorage.setItem("cat_users_v3", JSON.stringify(users));
+      localStorage.setItem("cat_users_v5", JSON.stringify(users));
       renderAdminUserTable();
     }
 
@@ -1470,7 +1742,7 @@
     function clearExamResults() {
       if (!confirm("Hapus seluruh riwayat nilai ujian?")) return;
       examResults = [];
-      localStorage.setItem("cat_results_v3", JSON.stringify(examResults));
+      localStorage.setItem("cat_results_v5", JSON.stringify(examResults));
       renderAdminRekapTable();
     }
 
